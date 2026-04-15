@@ -1,0 +1,12 @@
+{
+  "name": "pi-mono-mock",
+  "version": "1.0.0",
+  "description": "Mock Pi-Mono agent for testing GitHub deployment",
+  "main": "agent.py",
+  "scripts": {
+    "start": "python3 agent.py --config config.json"
+  },
+  "keywords": ["papernode", "agent", "pi-mono"],
+  "author": "",
+  "license": "MIT"
+}
