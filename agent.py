@@ -13,10 +13,9 @@ import json
 from pathlib import Path
 from datetime import datetime
 
-# Add parent directory to path for papernode imports
-sys.path.insert(0, str(Path(__file__).parent.parent.parent))
-
-from papernode import client, exceptions
+# Import from local directory (bundled with agent)
+import client
+import exceptions
 
 logging.basicConfig(
     level=logging.INFO,
